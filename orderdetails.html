@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track a request — Laboze laboratory equipment</title>
+<meta name="description" content="Track a Laboze quotation request by its reference.">
+<meta name="theme-color" content="#f3f2ee">
+<link rel="icon" href="assets/img/laboze-mark.png">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/d3.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/fx.css">
+<link rel="stylesheet" href="assets/css/products.css">
+<link rel="stylesheet" href="assets/css/cart.css">
+<link rel="stylesheet" href="assets/css/thankyou.css">
+<link rel="stylesheet" href="assets/css/order.css">
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a[href$='.html']"},"eagerness":"moderate"}],"prerender":[{"where":{"selector_matches":".btn, .nav a"},"eagerness":"conservative"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="index.html" aria-label="Laboze home"><img src="assets/img/laboze-logo.png" alt="Laboze" width="640" height="126"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="allproduct.html">Products</a>
+      <a href="allcatalog.html">Catalogs</a>
+      <a href="aboutus.html">About</a>
+      <a href="blog.html">Insights</a>
+      <a href="contactus.html">Contact</a>
+    </nav>
+    <div class="tools">
+      <a class="ico" href="searchproduct.html" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+      <a class="ico hide-s" href="signin.html" aria-label="Sign in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg></a>
+      <a class="ico" href="addtocart.html" aria-label="Enquiry list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6M10 3v6.2L4.8 18a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9.2V3"/><path d="M7.5 14.5h9"/></svg><span class="n" data-enq-n></span></a>
+      <a class="btn sm" href="checkout.html">Request a quote <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="ico menu-b" popovertarget="mnav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" popover>
+  <div class="mnav-top">
+    <img src="assets/img/laboze-logo.png" alt="Laboze" width="120" height="24" style="height:24px;width:auto">
+    <button class="ico" popovertarget="mnav" popovertargetaction="hide" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <a class="ml" href="index.html">Home <span>01</span></a>
+  <a class="ml" href="allproduct.html">Products <span>02</span></a>
+  <a class="ml" href="allcatalog.html">Catalogs <span>03</span></a>
+  <a class="ml" href="aboutus.html">About <span>04</span></a>
+  <a class="ml" href="blog.html">Insights <span>05</span></a>
+  <a class="ml" href="contactus.html">Contact <span>06</span></a>
+  <a class="ml" href="signin.html">Sign in <span>07</span></a>
+  <a class="btn" href="checkout.html">Request a quote <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+
+<main id="main">
+  <section class="od-hero" aria-labelledby="odT">
+    <div class="wrap">
+      <div class="od-hg">
+        <div><p class="tag"><i></i> File LZ-T1 <b>Request dossier</b></p><h1 class="ct-h" id="odT"><span>Track a</span><span><em>request.</em></span></h1></div>
+        <form class="od-look" id="odLook" role="search">
+          <label class="mono" for="odQ">Reference</label>
+          <div><input id="odQ" placeholder="LZ-XXXXXX" autocomplete="off" spellcheck="false" maxlength="24" autocapitalize="characters"><button class="btn" type="submit">Find <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          <p class="mono od-look-n">Requests sent from this device are listed below.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="od" aria-label="Requests">
+    <div class="wrap od-g">
+      <aside class="od-ix" aria-label="Requests on this device">
+        <p class="mono od-ix-h">On this device <b id="odN"></b></p>
+        <ul id="odList"></ul>
+      </aside>
+      <div class="od-d" id="odD"></div>
+    </div>
+  </section>
+</main>
+
+<dialog class="pk od-cf" id="odCf" aria-labelledby="cfT">
+  <div class="cf-in">
+    <h2 id="cfT">Withdraw this request?</h2>
+    <p>It will be marked as withdrawn on this device. If our team has already started on it, contact us so they can stop.</p>
+    <div class="cf-a"><button type="button" class="btn ghost" id="cfNo">Keep it</button><button type="button" class="btn cf-yes" id="cfYes">Withdraw</button></div>
+  </div>
+</dialog>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div class="ftr-l">
+        <img src="assets/img/laboze-logo.png" alt="Laboze" width="640" height="126">
+        <p>Laboratory shakers, magnetic stirrers and ultrasonic cleaners, listed with full specifications.</p>
+        <div class="ftr-ct">
+          <div><span>Phone</span><a href="tel:+918356899033">+91 83568 99033</a></div>
+          <div><span>Email</span><a href="mailto:sayyednurinr@gmail.com">sayyednurinr@gmail.com</a></div>
+          <div><span>Office</span><p>Quatro House, Lyon Way,<br>Camberley, Surrey GU16 7ER,<br>United Kingdom</p></div>
+        </div>
+        <a class="btn" href="checkout.html">Request a quote <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="ftr-c"><h4>Products</h4><a href="allproduct.html">All products</a><a href="category.html">Categories</a><a href="subcategory.html">Subcategories</a><a href="section.html">Sections</a><a href="compare.html">Compare</a><a href="finder.html">Product finder</a><a href="searchproduct.html">Search</a></div>
+      <div class="ftr-c"><h4>Catalogs</h4><a href="allcatalog.html">All catalogs</a><a href="singlecatalog.html">Product catalog</a><a href="gallery.html">Gallery</a><a href="blog.html">Insights</a></div>
+      <div class="ftr-c"><h4>Company</h4><a href="aboutus.html">About us</a><a href="career.html">Careers</a><a href="contactus.html">Contact</a><a href="faq.html">FAQ</a></div>
+      <div class="ftr-c"><h4>Account</h4><a href="signin.html">Sign in</a><a href="signup.html">Create account</a><a href="myaccount.html">My account</a><a href="addtocart.html">Enquiry list</a><a href="orderdetails.html">Request details</a></div>
+    </div>
+  </div>
+  <div class="ftr-big" aria-hidden="true"><b>LABOZE</b></div>
+  <div class="wrap ftr-bot">
+    <span>© <span data-year>2026</span> Laboze. All rights reserved.</span>
+    <nav aria-label="Legal"><a href="privacypolicy.html">Privacy policy</a><a href="termsandconditions.html">Terms &amp; conditions</a><a href="sitemap.html">Sitemap</a></nav>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><i></i><span></span></div>
+
+<script type="application/json" id="pd">[
+{"code":"BZDS-502","name":"3D Oscillator Shaker","fam":"sh","img":"bzds-502","spec":[["Display","LCD"],["Tilt angle","10°"],["Speed","10 – 80 rpm"]],"speed":[10,80],"fn":["dig"]},
+{"code":"BZSS-501","name":"Circular Shaker","fam":"sh","img":"bzss-501","spec":[["Amplitude","20 mm"],["Speed range","40 – 200 rpm"],["Time range","1 min – 19 h 59 min"]],"speed":[40,200],"fn":[]},
+{"code":"BZDTS-501","name":"Desktop Shaker","fam":"sh","img":"bzdts-501","spec":[["Volume","70 L"],["Temperature range","5 – 60 °C"],["Resolution","0.1 °C"]],"vol":70,"temp":[5,60],"fn":["temp"]},
+{"code":"BZSK-501","name":"Digital Shaker","fam":"sh","img":"bzsk-501","spec":[["Shaking mode","Orbital or linear"],["Orbital diameter","Φ 10 mm"],["Speed range","20 – 500 rpm"]],"speed":[20,500],"fn":["dig"]},
+{"code":"BZHS-601","name":"Magnetic Hotplate Stirrer","fam":"st","img":"bzhs-601","spec":[["Control","Digital control panel"],["Function","Heating & stirring"],["Motor","Brushless motor"]],"fn":["heat","dig"]},
+{"code":"BZHMS-501","name":"Hotplate Magnetic Stirrer","fam":"st","img":"bzhms-501","spec":[["Plate","Stainless steel coated ceramic"],["Max. sample volume","20 L"],["Max. stir bar","80 mm"]],"vol":20,"fn":["heat"]},
+{"code":"BZLM-501","name":"Large Capacity Magnetic Stirrer","fam":"st","img":"bzlm-501","spec":[["Max. stirring volume","10 L"],["Speed range","50 – 1500 rpm"],["Speed accuracy","± 10 rpm"]],"speed":[50,1500],"vol":10,"fn":[]},
+{"code":"BZMS-501","name":"Magnetic Stirrer","fam":"st","img":"bzms-501","spec":[["Speed range","150 – 1600 rpm"],["Max. volume","10 L"],["Plate","Ceramic-coated aluminium"]],"speed":[150,1600],"vol":10,"fn":[]},
+{"code":"BZUC-603","name":"Industrial Ultrasonic Cleaner","fam":"us","img":"bzuc-603","spec":[["Tank capacity","2 L"],["Ultrasonic power","60 W"],["Frequency","40 kHz"]],"vol":2,"fn":[]},
+{"code":"BZUM-501","name":"Mini Ultrasonic Cleaner","fam":"us","img":"bzum-501","spec":[["Capacity","0.8 L"],["Frequency","40 kHz"],["Display","Mechanical"]],"vol":0.8,"fn":[]},
+{"code":"BZMU-501","name":"Multi-Function Ultrasonic Cleaner","fam":"us","img":"bzmu-501","spec":[["Tank capacity","2.2 L"],["Heating power","100 W"],["Ultrasonic power","160 W"]],"vol":2.2,"fn":["heat"]},
+{"code":"BZMTU-501","name":"Multi-Tank Ultrasonic Cleaning System","fam":"us","img":"bzmtu-501","spec":[["Capacity","45 L"],["Cleaning heater","20 – 95 °C"],["Drying heater","20 – 95 °C"]],"vol":45,"temp":[20,95],"fn":["heat","temp"]}
+]</script>
+<script src="assets/js/d3.js"></script>
+<script src="assets/js/order.js"></script>
+<script src="assets/js/fx.js"></script>
+</body>
+</html>

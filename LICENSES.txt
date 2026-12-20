@@ -1,0 +1,17 @@
+Laboze - Design 3
+Third-party material used in this project
+
+three.js
+  Copyright 2010-2024 three.js authors
+  MIT License - https://github.com/mrdoob/three.js/blob/dev/LICENSE
+
+Archivo (font)
+  Copyright The Archivo Project Authors
+  SIL Open Font License 1.1 - https://openfontlicense.org
+
+JetBrains Mono (font)
+  Copyright The JetBrains Mono Project Authors
+  SIL Open Font License 1.1 - https://openfontlicense.org
+
+Studio lighting (assets/env/studio-rgbe.png)
+  Poly Haven - CC0 1.0 - https://polyhaven.com/license

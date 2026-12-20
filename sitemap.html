@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sitemap — Laboze</title>
+<meta name="description" content="Every page of the Laboze website on one map, with direct links to each instrument, catalog, lab note and FAQ answer.">
+<meta name="theme-color" content="#f3f2ee">
+<link rel="icon" href="assets/img/laboze-mark.png">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/d3.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/fx.css">
+<link rel="stylesheet" href="assets/css/about.css">
+<link rel="stylesheet" href="assets/css/sitemap.css">
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a[href$='.html']"},"eagerness":"moderate"}],"prerender":[{"where":{"selector_matches":".btn, .nav a"},"eagerness":"conservative"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="index.html" aria-label="Laboze home"><img src="assets/img/laboze-logo.png" alt="Laboze" width="640" height="126"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="allproduct.html">Products</a>
+      <a href="allcatalog.html">Catalogs</a>
+      <a href="aboutus.html">About</a>
+      <a href="blog.html">Insights</a>
+      <a href="contactus.html">Contact</a>
+    </nav>
+    <div class="tools">
+      <a class="ico" href="searchproduct.html" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+      <a class="ico hide-s" href="signin.html" aria-label="Sign in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8.5" r="3.6"/><path d="M4.5 20c1.3-3.6 4.2-5.4 7.5-5.4s6.2 1.8 7.5 5.4"/></svg></a>
+      <a class="ico" href="addtocart.html" aria-label="Enquiry list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6M10 3v6.2L4.8 18a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9.2V3"/><path d="M7.5 14.5h9"/></svg><span class="n" data-enq-n></span></a>
+      <a class="btn sm" href="checkout.html">Request a quote <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="ico menu-b" popovertarget="mnav" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" popover>
+  <div class="mnav-top">
+    <img src="assets/img/laboze-logo.png" alt="Laboze" width="120" height="24" style="height:24px;width:auto">
+    <button class="ico" popovertarget="mnav" popovertargetaction="hide" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <a class="ml" href="index.html">Home <span>01</span></a>
+  <a class="ml" href="allproduct.html">Products <span>02</span></a>
+  <a class="ml" href="allcatalog.html">Catalogs <span>03</span></a>
+  <a class="ml" href="aboutus.html">About <span>04</span></a>
+  <a class="ml" href="blog.html">Insights <span>05</span></a>
+  <a class="ml" href="contactus.html">Contact <span>06</span></a>
+  <a class="ml" href="signin.html">Sign in <span>07</span></a>
+  <a class="btn" href="checkout.html">Request a quote <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+
+<main id="main">
+  <section class="hero sm-hero" aria-labelledby="hTitle">
+    <div class="wrap">
+      <div class="sm-hg">
+        <div>
+          <p class="tag"><i></i> Index <b>Sitemap</b></p>
+          <h1 class="h1 sm-h" id="hTitle"><span><b>Every page,</b></span><span><b>one map.</b></span></h1>
+        </div>
+        <div class="sm-meta">
+          <p class="lead">The whole Laboze website on one page. Follow the map, or type to find any page, instrument, note or answer.</p>
+          <dl class="sm-st"><div><dt>Pages</dt><dd>30</dd></div><div><dt>Sections</dt><dd>07</dd></div><div><dt>Direct links</dt><dd>43</dd></div></dl>
+        </div>
+      </div>
+      <div class="sm-tree" id="smTree"><svg class="sm-wires" id="smWires" aria-hidden="true"></svg><div class="sm-c0"><a class="sm-root" href="index.html" data-n="home"><span class="mono">01 page</span><b>Home</b><small>laboze</small></a></div><div class="sm-c1"><a class="sm-gp" href="#g-shop" data-n="shop" data-p="home"><b>Products</b><span class="mono">08</span></a><a class="sm-gp" href="#g-cat" data-n="cat" data-p="home"><b>Catalogs</b><span class="mono">03</span></a><a class="sm-gp" href="#g-quote" data-n="quote" data-p="home"><b>Quotes</b><span class="mono">04</span></a><a class="sm-gp" href="#g-co" data-n="co" data-p="home"><b>Company</b><span class="mono">03</span></a><a class="sm-gp" href="#g-learn" data-n="learn" data-p="home"><b>Insights</b><span class="mono">03</span></a><a class="sm-gp" href="#g-acc" data-n="acc" data-p="home"><b>Account</b><span class="mono">05</span></a><a class="sm-gp" href="#g-legal" data-n="legal" data-p="home"><b>Legal</b><span class="mono">03</span></a></div><div class="sm-c2"><div class="sm-pg" data-g="shop" data-label="Products"><a href="allproduct.html" data-p="shop">All products</a><a href="category.html" data-p="shop">Categories</a><a href="subcategory.html" data-p="shop">Subcategories</a><a href="section.html" data-p="shop">Sections</a><a href="description.html" data-p="shop">Product details</a><a href="compare.html" data-p="shop">Compare</a><a href="finder.html" data-p="shop">Product finder</a><a href="searchproduct.html" data-p="shop">Search</a></div><div class="sm-pg" data-g="cat" data-label="Catalogs"><a href="allcatalog.html" data-p="cat">All catalogs</a><a href="singlecatalog.html" data-p="cat">Single catalog</a><a href="gallery.html" data-p="cat">Gallery</a></div><div class="sm-pg" data-g="quote" data-label="Quotes"><a href="addtocart.html" data-p="quote">Enquiry list</a><a href="checkout.html" data-p="quote">Request a quote</a><a href="thankyou.html" data-p="quote">Thank you</a><a href="orderdetails.html" data-p="quote">Track a request</a></div><div class="sm-pg" data-g="co" data-label="Company"><a href="aboutus.html" data-p="co">About us</a><a href="career.html" data-p="co">Careers</a><a href="contactus.html" data-p="co">Contact</a></div><div class="sm-pg" data-g="learn" data-label="Insights"><a href="blog.html" data-p="learn">Lab notes</a><a href="blogdetails.html" data-p="learn">Lab note</a><a href="faq.html" data-p="learn">FAQ</a></div><div class="sm-pg" data-g="acc" data-label="Account"><a href="signin.html" data-p="acc">Sign in</a><a href="signup.html" data-p="acc">Create account</a><a href="forgotpassword.html" data-p="acc">Forgot password</a><a href="enterotp.html" data-p="acc">Verification code</a><a href="myaccount.html" data-p="acc">My account</a></div><div class="sm-pg" data-g="legal" data-label="Legal"><a href="privacypolicy.html" data-p="legal">Privacy policy</a><a href="termsandconditions.html" data-p="legal">Terms and conditions</a><a href="sitemap.html" data-p="legal">Sitemap</a></div></div></div>
+    </div>
+  </section>
+
+  <div class="sm-bar"><div class="wrap sm-bar-in"><label class="sm-q"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span class="sr-only">Find a page</span><input id="smQ" type="search" placeholder="Find a page, instrument or answer" autocomplete="off"></label><p class="mono sm-cnt" id="smCnt" aria-live="polite"></p><span class="mono sm-key"><i></i>Visited in this browser</span></div></div>
+
+  <section class="sm-s" aria-labelledby="ixT">
+    <div class="wrap">
+      <div class="sh"><p class="tag"><i></i> 01 <b>All pages</b></p><h2 id="ixT">The full <em>index.</em></h2></div>
+      <div class="sm-ix" id="smIx"><section class="sm-g" id="g-home" aria-labelledby="gh-home"><h3 id="gh-home">Start<span class="mono">01</span></h3><ul><li><a href="index.html"><span class="mono">01</span><b>Home</b><small>The full Laboze range, the 3D stirrer and how we work</small><code class="mono">index.html</code></a></li></ul></section><section class="sm-g" id="g-shop" aria-labelledby="gh-shop"><h3 id="gh-shop">Products<span class="mono">08</span></h3><ul><li><a href="allproduct.html"><span class="mono">02</span><b>All products</b><small>Every instrument with filters and a spec table</small><code class="mono">allproduct.html</code></a></li><li><a href="category.html"><span class="mono">03</span><b>Categories</b><small>Shakers, stirrers and ultrasonic cleaners by family</small><code class="mono">category.html</code></a></li><li><a href="subcategory.html"><span class="mono">04</span><b>Subcategories</b><small>Narrow a family down by type</small><code class="mono">subcategory.html</code></a></li><li><a href="section.html"><span class="mono">05</span><b>Sections</b><small>Browse by what your lab does</small><code class="mono">section.html</code></a></li><li><a href="description.html"><span class="mono">06</span><b>Product details</b><small>Full specifications for one instrument</small><code class="mono">description.html</code></a></li><li><a href="compare.html"><span class="mono">07</span><b>Compare</b><small>Up to three instruments side by side</small><code class="mono">compare.html</code></a></li><li><a href="finder.html"><span class="mono">08</span><b>Product finder</b><small>Five questions to the right instrument</small><code class="mono">finder.html</code></a></li><li><a href="searchproduct.html"><span class="mono">09</span><b>Search</b><small>Search products and lab notes</small><code class="mono">searchproduct.html</code></a></li></ul></section><section class="sm-g" id="g-cat" aria-labelledby="gh-cat"><h3 id="gh-cat">Catalogs<span class="mono">03</span></h3><ul><li><a href="allcatalog.html"><span class="mono">10</span><b>All catalogs</b><small>The catalog shelf and custom PDF builder</small><code class="mono">allcatalog.html</code></a></li><li><a href="singlecatalog.html"><span class="mono">11</span><b>Single catalog</b><small>One catalog to read online or print</small><code class="mono">singlecatalog.html</code></a></li><li><a href="gallery.html"><span class="mono">12</span><b>Gallery</b><small>Labs, microscopy, glassware and our instruments</small><code class="mono">gallery.html</code></a></li></ul></section><section class="sm-g" id="g-quote" aria-labelledby="gh-quote"><h3 id="gh-quote">Quotes<span class="mono">04</span></h3><ul><li><a href="addtocart.html"><span class="mono">13</span><b>Enquiry list</b><small>Instruments you want to ask about</small><code class="mono">addtocart.html</code></a></li><li><a href="checkout.html"><span class="mono">14</span><b>Request a quote</b><small>Send your list with your details</small><code class="mono">checkout.html</code></a></li><li><a href="thankyou.html"><span class="mono">15</span><b>Thank you</b><small>Your request reference and next steps</small><code class="mono">thankyou.html</code></a></li><li><a href="orderdetails.html"><span class="mono">16</span><b>Track a request</b><small>Follow or withdraw a request</small><code class="mono">orderdetails.html</code></a></li></ul></section><section class="sm-g" id="g-co" aria-labelledby="gh-co"><h3 id="gh-co">Company<span class="mono">03</span></h3><ul><li><a href="aboutus.html"><span class="mono">17</span><b>About us</b><small>Who we are and what we stand for</small><code class="mono">aboutus.html</code></a></li><li><a href="career.html"><span class="mono">18</span><b>Careers</b><small>Open roles and how to apply</small><code class="mono">career.html</code></a></li><li><a href="contactus.html"><span class="mono">19</span><b>Contact</b><small>Phone, email, office and a message form</small><code class="mono">contactus.html</code></a></li></ul></section><section class="sm-g" id="g-learn" aria-labelledby="gh-learn"><h3 id="gh-learn">Insights<span class="mono">03</span></h3><ul><li><a href="blog.html"><span class="mono">20</span><b>Lab notes</b><small>Short practical guides for the bench</small><code class="mono">blog.html</code></a></li><li><a href="blogdetails.html"><span class="mono">21</span><b>Lab note</b><small>One guide with a checklist</small><code class="mono">blogdetails.html</code></a></li><li><a href="faq.html"><span class="mono">22</span><b>FAQ</b><small>Quick answers to common questions</small><code class="mono">faq.html</code></a></li></ul></section><section class="sm-g" id="g-acc" aria-labelledby="gh-acc"><h3 id="gh-acc">Account<span class="mono">05</span></h3><ul><li><a href="signin.html"><span class="mono">23</span><b>Sign in</b><small>Access the account on this device</small><code class="mono">signin.html</code></a></li><li><a href="signup.html"><span class="mono">24</span><b>Create account</b><small>Profile that fills the quote form</small><code class="mono">signup.html</code></a></li><li><a href="forgotpassword.html"><span class="mono">25</span><b>Forgot password</b><small>Reset with a six-digit code</small><code class="mono">forgotpassword.html</code></a></li><li><a href="enterotp.html"><span class="mono">26</span><b>Verification code</b><small>Confirm it is you</small><code class="mono">enterotp.html</code></a></li><li><a href="myaccount.html"><span class="mono">27</span><b>My account</b><small>Profile, requests and your data</small><code class="mono">myaccount.html</code></a></li></ul></section><section class="sm-g" id="g-legal" aria-labelledby="gh-legal"><h3 id="gh-legal">Legal<span class="mono">03</span></h3><ul><li><a href="privacypolicy.html"><span class="mono">28</span><b>Privacy policy</b><small>How your data is handled, with a live data panel</small><code class="mono">privacypolicy.html</code></a></li><li><a href="termsandconditions.html"><span class="mono">29</span><b>Terms and conditions</b><small>How enquiries become orders</small><code class="mono">termsandconditions.html</code></a></li><li><a href="sitemap.html"><span class="mono">30</span><b>Sitemap</b><small>This page</small><code class="mono">sitemap.html</code></a></li></ul></section></div>
+      <div class="sh sm-sh2"><p class="tag"><i></i> 02 <b>Direct links</b></p><h2>Straight <em>to the point.</em></h2><p>Jump to a single instrument, catalog, lab note or answer.</p></div>
+      <div class="sm-dp" id="smDp"><section class="sm-d"><h3>Product families<span class="mono">03</span></h3><ul><li><a href="category.html?f=sh"><b>Shakers</b><small class="mono">Category</small></a></li><li><a href="category.html?f=st"><b>Stirrers</b><small class="mono">Category</small></a></li><li><a href="category.html?f=us"><b>Ultrasonic cleaners</b><small class="mono">Category</small></a></li></ul></section><section class="sm-d"><h3>Instruments<span class="mono">12</span></h3><ul><li><a href="description.html?p=BZDS-502"><b>3D Oscillator Shaker</b><small class="mono">BZDS-502</small></a></li><li><a href="description.html?p=BZSS-501"><b>Circular Shaker</b><small class="mono">BZSS-501</small></a></li><li><a href="description.html?p=BZDTS-501"><b>Desktop Shaker</b><small class="mono">BZDTS-501</small></a></li><li><a href="description.html?p=BZSK-501"><b>Digital Shaker</b><small class="mono">BZSK-501</small></a></li><li><a href="description.html?p=BZHS-601"><b>Magnetic Hotplate Stirrer</b><small class="mono">BZHS-601</small></a></li><li><a href="description.html?p=BZHMS-501"><b>Hotplate Magnetic Stirrer</b><small class="mono">BZHMS-501</small></a></li><li><a href="description.html?p=BZLM-501"><b>Large Capacity Magnetic Stirrer</b><small class="mono">BZLM-501</small></a></li><li><a href="description.html?p=BZMS-501"><b>Magnetic Stirrer</b><small class="mono">BZMS-501</small></a></li><li><a href="description.html?p=BZUC-603"><b>Industrial Ultrasonic Cleaner</b><small class="mono">BZUC-603</small></a></li><li><a href="description.html?p=BZUM-501"><b>Mini Ultrasonic Cleaner</b><small class="mono">BZUM-501</small></a></li><li><a href="description.html?p=BZMU-501"><b>Multi-Function Ultrasonic Cleaner</b><small class="mono">BZMU-501</small></a></li><li><a href="description.html?p=BZMTU-501"><b>Multi-Tank Ultrasonic Cleaning System</b><small class="mono">BZMTU-501</small></a></li></ul></section><section class="sm-d"><h3>Catalogs<span class="mono">04</span></h3><ul><li><a href="singlecatalog.html?c=shaker"><b>Laboratory Shakers</b><small class="mono">No. 01</small></a></li><li><a href="singlecatalog.html?c=stirrer"><b>Magnetic Stirrers</b><small class="mono">No. 02</small></a></li><li><a href="singlecatalog.html?c=ultrasonic"><b>Ultrasonic Cleaners</b><small class="mono">No. 03</small></a></li><li><a href="singlecatalog.html?c=all"><b>Complete Catalog</b><small class="mono">No. 04</small></a></li></ul></section><section class="sm-d"><h3>Lab notes<span class="mono">08</span></h3><ul><li><a href="blogdetails.html?a=choose-laboratory-shaker"><b>How to choose the right laboratory shaker</b><small class="mono">Guides</small></a></li><li><a href="blogdetails.html?a=magnetic-vs-hotplate-stirrer"><b>Magnetic stirrer or hotplate stirrer: which do you need?</b><small class="mono">Guides</small></a></li><li><a href="blogdetails.html?a=ultrasonic-cleaner-care"><b>A simple care routine for your ultrasonic cleaner</b><small class="mono">Maintenance</small></a></li><li><a href="blogdetails.html?a=organised-lab-bench"><b>Five habits of a well-organised lab bench</b><small class="mono">Lab life</small></a></li><li><a href="blogdetails.html?a=degassing-with-ultrasound"><b>Degassing solvents with ultrasound: when and why</b><small class="mono">Applications</small></a></li><li><a href="blogdetails.html?a=temperature-controlled-shaking"><b>Temperature-controlled shaking for culture work</b><small class="mono">Applications</small></a></li><li><a href="blogdetails.html?a=glassware-in-the-bath"><b>Glassware cleaning: what goes in the bath, and what does not</b><small class="mono">Maintenance</small></a></li><li><a href="blogdetails.html?a=equipping-a-teaching-lab"><b>Planning equipment for a new teaching lab</b><small class="mono">Lab life</small></a></li></ul></section><section class="sm-d"><h3>FAQ answers<span class="mono">16</span></h3><ul><li><a href="faq.html#how-do-i-get-a-price-for-an-instrument"><b>How do I get a price for an instrument?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#can-i-ask-about-several-products-at-once"><b>Can I ask about several products at once?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#do-i-need-an-account-to-send-a-request"><b>Do I need an account to send a request?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#can-i-include-installation-or-training-in-my-quo"><b>Can I include installation or training in my quote?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#how-do-i-follow-a-request-i-have-already-sent"><b>How do I follow a request I have already sent?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#which-type-of-shaker-should-i-choose"><b>Which type of shaker should I choose?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#do-i-need-a-magnetic-stirrer-or-a-hotplate-stirr"><b>Do I need a magnetic stirrer or a hotplate stirrer?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#can-i-compare-models-side-by-side"><b>Can I compare models side by side?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#where-can-i-find-full-specifications"><b>Where can I find full specifications?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#can-i-get-a-catalog-as-a-pdf"><b>Can I get a catalog as a PDF?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#do-you-deliver-to-my-location"><b>Do you deliver to my location?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#what-warranty-comes-with-the-instruments"><b>What warranty comes with the instruments?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#how-do-i-look-after-my-instruments"><b>How do I look after my instruments?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#i-forgot-my-password-what-should-i-do"><b>I forgot my password. What should I do?</b><small class="mono">Answer</small></a></li><li><a href="faq.html#i-did-not-receive-my-verification-code"><b>I did not receive my verification code.</b><small class="mono">Answer</small></a></li><li><a href="faq.html#what-happens-to-the-details-i-send"><b>What happens to the details I send?</b><small class="mono">Answer</small></a></li></ul></section></div>
+      <p class="sm-none" id="smNone" hidden>Nothing matches that. Try a product name, a code such as BZHS-601, or a word like “warranty”.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-top">
+      <div class="ftr-l">
+        <img src="assets/img/laboze-logo.png" alt="Laboze" width="640" height="126">
+        <p>Laboratory shakers, magnetic stirrers and ultrasonic cleaners, listed with full specifications.</p>
+        <div class="ftr-ct">
+          <div><span>Phone</span><a href="tel:+918356899033">+91 83568 99033</a></div>
+          <div><span>Email</span><a href="mailto:sayyednurinr@gmail.com">sayyednurinr@gmail.com</a></div>
+          <div><span>Office</span><p>Quatro House, Lyon Way,<br>Camberley, Surrey GU16 7ER,<br>United Kingdom</p></div>
+        </div>
+        <a class="btn" href="checkout.html">Request a quote <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="ftr-c"><h4>Products</h4><a href="allproduct.html">All products</a><a href="category.html">Categories</a><a href="subcategory.html">Subcategories</a><a href="section.html">Sections</a><a href="compare.html">Compare</a><a href="finder.html">Product finder</a><a href="searchproduct.html">Search</a></div>
+      <div class="ftr-c"><h4>Catalogs</h4><a href="allcatalog.html">All catalogs</a><a href="singlecatalog.html">Product catalog</a><a href="gallery.html">Gallery</a><a href="blog.html">Insights</a></div>
+      <div class="ftr-c"><h4>Company</h4><a href="aboutus.html">About us</a><a href="career.html">Careers</a><a href="contactus.html">Contact</a><a href="faq.html">FAQ</a></div>
+      <div class="ftr-c"><h4>Account</h4><a href="signin.html">Sign in</a><a href="signup.html">Create account</a><a href="myaccount.html">My account</a><a href="addtocart.html">Enquiry list</a><a href="orderdetails.html">Request details</a></div>
+    </div>
+  </div>
+  <div class="ftr-big" aria-hidden="true"><b>LABOZE</b></div>
+  <div class="wrap ftr-bot">
+    <span>© <span data-year>2026</span> Laboze. All rights reserved.</span>
+    <nav aria-label="Legal"><a href="privacypolicy.html">Privacy policy</a><a href="termsandconditions.html">Terms &amp; conditions</a><a href="sitemap.html">Sitemap</a></nav>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><i></i><span></span></div>
+
+<script type="application/json" id="pd">[
+{"code":"BZDS-502","name":"3D Oscillator Shaker","fam":"sh","img":"bzds-502","spec":[["Display","LCD"],["Tilt angle","10°"],["Speed","10 – 80 rpm"]],"speed":[10,80]},
+{"code":"BZSS-501","name":"Circular Shaker","fam":"sh","img":"bzss-501","spec":[["Amplitude","20 mm"],["Speed range","40 – 200 rpm"],["Time range","1 min – 19 h 59 min"]],"speed":[40,200]},
+{"code":"BZDTS-501","name":"Desktop Shaker","fam":"sh","img":"bzdts-501","spec":[["Volume","70 L"],["Temperature range","5 – 60 °C"],["Resolution","0.1 °C"]],"vol":70,"temp":[5,60]},
+{"code":"BZSK-501","name":"Digital Shaker","fam":"sh","img":"bzsk-501","spec":[["Shaking mode","Orbital or linear"],["Orbital diameter","Φ 10 mm"],["Speed range","20 – 500 rpm"]],"speed":[20,500]},
+{"code":"BZHS-601","name":"Magnetic Hotplate Stirrer","fam":"st","img":"bzhs-601","spec":[["Control","Digital control panel"],["Function","Heating & stirring"],["Motor","Brushless motor"]]},
+{"code":"BZHMS-501","name":"Hotplate Magnetic Stirrer","fam":"st","img":"bzhms-501","spec":[["Plate","Stainless steel coated ceramic"],["Max. sample volume","20 L"],["Max. stir bar","80 mm"]],"vol":20},
+{"code":"BZLM-501","name":"Large Capacity Magnetic Stirrer","fam":"st","img":"bzlm-501","spec":[["Max. stirring volume","10 L"],["Speed range","50 – 1500 rpm"],["Speed accuracy","± 10 rpm"]],"speed":[50,1500],"vol":10},
+{"code":"BZMS-501","name":"Magnetic Stirrer","fam":"st","img":"bzms-501","spec":[["Speed range","150 – 1600 rpm"],["Max. volume","10 L"],["Plate","Ceramic-coated aluminium"]],"speed":[150,1600],"vol":10},
+{"code":"BZUC-603","name":"Industrial Ultrasonic Cleaner","fam":"us","img":"bzuc-603","spec":[["Tank capacity","2 L"],["Ultrasonic power","60 W"],["Frequency","40 kHz"]],"vol":2},
+{"code":"BZUM-501","name":"Mini Ultrasonic Cleaner","fam":"us","img":"bzum-501","spec":[["Capacity","0.8 L"],["Frequency","40 kHz"],["Display","Mechanical"]],"vol":0.8},
+{"code":"BZMU-501","name":"Multi-Function Ultrasonic Cleaner","fam":"us","img":"bzmu-501","spec":[["Tank capacity","2.2 L"],["Heating power","100 W"],["Ultrasonic power","160 W"]],"vol":2.2},
+{"code":"BZMTU-501","name":"Multi-Tank Ultrasonic Cleaning System","fam":"us","img":"bzmtu-501","spec":[["Capacity","45 L"],["Cleaning heater","20 – 95 °C"],["Drying heater","20 – 95 °C"]],"vol":45,"temp":[20,95]}
+]</script>
+<script src="assets/js/d3.js"></script>
+<script src="assets/js/sitemap.js"></script>
+<script src="assets/js/fx.js"></script>
+</body>
+</html>
