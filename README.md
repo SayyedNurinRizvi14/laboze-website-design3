@@ -1,5 +1,7 @@
 # Laboze Website - Design 3
 
+**Live website:** https://sayyednurinrizvi14.github.io/laboze-website-design3/
+
 A premium "Lab Precision" design for **Laboze**, a laboratory equipment brand.
 
 ## Pages (31)
